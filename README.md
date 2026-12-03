@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/kikilui7676-cmyk/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/rank.svg)](https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c)
 [![reward](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/kikilui7676-cmyk/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/reward.svg)](https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c)
 
-A single line, under 160 characters: the funniest excuse for being late to work. A 7:15 start, a tractor hauling 400 hay bales uphill at 12 mph, and a 9 a.m. meeting missed.
+A single line, under 160 characters: the funniest excuse for being late to work. A neighbour's parrot learned the boss's voice, ordered a day off, and the orders were followed — technically.
 
 ## Run it
 
